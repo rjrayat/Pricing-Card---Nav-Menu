@@ -1,0 +1,44 @@
+[
+    {
+      "id": 1,
+      "plan_name": "Basic",
+      "price_monthly": 4.99,
+      "features": [
+        "Ad-supported streaming",
+        "Standard audio quality",
+        "Listen on one device",
+        "Limited skips"
+      ],
+      "button_text": "Join Now",
+      "is_popular": false
+    },
+    {
+      "id": 2,
+      "plan_name": "Pro",
+      "price_monthly": 9.99,
+      "features": [
+        "Ad-free streaming",
+        "High-quality audio",
+        "Unlimited skips",
+        "Listen on multiple devices",
+        "Offline listening"
+      ],
+      "button_text": "Start Free Trial",
+      "is_popular": true
+    },
+    {
+      "id": 3,
+      "plan_name": "Premium",
+      "price_monthly": 14.99,
+      "features": [
+        "Ad-free streaming",
+        "Lossless audio (Hi-Fi)",
+        "Spatial audio support",
+        "Unlimited skips",
+        "All features of Pro plan",
+        "Exclusive early access to new releases"
+      ],
+      "button_text": "Go Premium",
+      "is_popular": false
+    }
+  ]
